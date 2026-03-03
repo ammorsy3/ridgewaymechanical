@@ -45,10 +45,10 @@ export default function CTASection({ onCtaClick }: CTASectionProps) {
 
               <div className="space-y-4">
                 <h2 className="text-4xl md:text-6xl lg:text-7xl font-bold text-white text-balance leading-tight">
-                  Ready to Clear Your <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-blue-600">Drain or Sewer?</span>
+                  Atlanta's Trusted <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-blue-600">Plumbing Experts</span>
                 </h2>
                 <p className="text-xl md:text-2xl text-slate-300 max-w-2xl mx-auto text-balance">
-                  Serving Gastonia, NC and surrounding areas. Free estimates — we finish every job to your complete satisfaction.
+                  Serving Atlanta, GA since 1985. Free estimates — we finish every job to your complete satisfaction.
                 </p>
               </div>
 
@@ -58,7 +58,7 @@ export default function CTASection({ onCtaClick }: CTASectionProps) {
                   className="bg-blue-600 hover:bg-blue-700 text-white px-10 py-8 text-xl rounded-2xl font-bold shadow-2xl shadow-blue-600/20 hover:scale-105 transition-all duration-300 flex items-center gap-3"
                 >
                   <Phone className="w-6 h-6 animate-pulse" />
-                  Call Now: (704) 579-9558
+                  Call Now: (770) 354-4594
                 </Button>
                 <Button
                   variant="outline"
@@ -72,9 +72,9 @@ export default function CTASection({ onCtaClick }: CTASectionProps) {
               {/* Trust Indicators */}
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-8 pt-12 border-t border-white/10 mt-12">
                 {[
-                  { icon: ShieldCheck, label: "Free Estimates", sub: "No obligation" },
-                  { icon: Award, label: "25% Senior & Veteran Discount", sub: "Just mention it when you call" },
-                  { icon: Clock, label: "Mon–Fri, 9AM–5PM", sub: "Gastonia, NC & surrounding areas" }
+                  { icon: ShieldCheck, label: "Free Estimates", sub: "No obligation, every job" },
+                  { icon: Award, label: "Top 1% Nationally", sub: "95%+ quality score since 1985" },
+                  { icon: Clock, label: "24-Hour Emergency Service", sub: "Atlanta, GA & surrounding areas" }
                 ].map((item, i) => (
                   <div key={i} className="flex flex-col items-center gap-2 group/item">
                     <div className="w-12 h-12 rounded-xl bg-white/5 flex items-center justify-center text-blue-400 group-hover/item:text-white group-hover/item:bg-blue-600 transition-all duration-300">

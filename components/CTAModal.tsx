@@ -156,14 +156,14 @@ export default function CTAModal({ isOpen, onClose }: CTAModalProps) {
                       <SelectValue placeholder="Select a service" />
                     </SelectTrigger>
                     <SelectContent>
-                      <SelectItem value="sewer-cleaning">Sewer Line Cleaning</SelectItem>
-                      <SelectItem value="hydro-jetting">Hydro Jetting</SelectItem>
-                      <SelectItem value="sewer-camera">Sewer Line Camera</SelectItem>
-                      <SelectItem value="drain-clog">Drain Clog & Repair</SelectItem>
-                      <SelectItem value="toilet">Toilet Repair / Install</SelectItem>
-                      <SelectItem value="faucet">Faucet Repair / Install</SelectItem>
+                      <SelectItem value="sewer-line">Sewer Line Repair / Replacement</SelectItem>
+                      <SelectItem value="gas-leak">Emergency Gas Leak Response</SelectItem>
+                      <SelectItem value="trenchless">Trenchless Water Line Repair</SelectItem>
+                      <SelectItem value="drain-cleaning">Drain Cleaning</SelectItem>
+                      <SelectItem value="plumbing-repair">Plumbing Repair</SelectItem>
+                      <SelectItem value="commercial">Commercial Plumbing</SelectItem>
                       <SelectItem value="water-heater">Water Heater Repair / Install</SelectItem>
-                      <SelectItem value="other">Other Plumbing Repair</SelectItem>
+                      <SelectItem value="other">Other / Not Sure</SelectItem>
                     </SelectContent>
                   </Select>
                 </div>
@@ -193,7 +193,7 @@ export default function CTAModal({ isOpen, onClose }: CTAModalProps) {
                 </Button>
 
                 <p className="text-xs text-text-secondary text-center">
-                  We respond as soon as possible — Mon–Fri, 9AM–5PM. Free estimates always.
+                  We respond as soon as possible. Free estimates always — Atlanta, GA.
                 </p>
               </form>
             )}

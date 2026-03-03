@@ -18,18 +18,18 @@ export default function Footer({ onCtaClick }: FooterProps) {
             <div className="flex items-center gap-3">
               <div className="w-12 h-12 rounded-xl border border-white/10 bg-white flex items-center justify-center flex-shrink-0 overflow-hidden">
                 <img
-                  src="/randy-sewer-drain-cleaning-logo.jpeg"
-                  alt="Randy's Sewer Drain Cleaning"
+                  src="/ridgeway-logo.webp"
+                  alt="Ridgeway Mechanical Plumbing"
                   className="w-full h-full object-contain"
                 />
               </div>
               <div>
-                <h3 className="text-lg font-black leading-none">Randy&apos;s Sewer</h3>
-                <p className="text-blue-400 text-xs font-bold tracking-wide">Drain Cleaning</p>
+                <h3 className="text-lg font-black leading-none">Ridgeway Mechanical</h3>
+                <p className="text-blue-400 text-xs font-bold tracking-wide">Plumbing</p>
               </div>
             </div>
             <p className="text-gray-400 text-sm">
-              Top quality sewer &amp; drain service in Gastonia, NC. Free estimates. Senior &amp; veteran discounts.
+              Trusted Atlanta plumber since 1985. Top 1% nationally with a 95%+ quality score. Free estimates always.
             </p>
           </div>
 
@@ -53,10 +53,10 @@ export default function Footer({ onCtaClick }: FooterProps) {
           <div className="space-y-3">
             <h4 className="font-semibold text-white">Business Hours</h4>
             <div className="text-gray-400 text-sm space-y-1">
-              <p>Monday – Friday: 9:00 AM – 5:00 PM</p>
-              <p>Saturday: By Appointment</p>
-              <p>Sunday: By Appointment</p>
-              <p className="text-blue-400 font-semibold">Free Estimates Always</p>
+              <p>Mon – Thu: 7:00 AM – 6:00 PM</p>
+              <p>Fri – Sat: 7:00 AM – 5:00 PM</p>
+              <p>Sun: 9:00 AM – 5:00 PM</p>
+              <p className="text-blue-400 font-semibold">24-Hour Emergency Service</p>
             </div>
           </div>
 
@@ -65,22 +65,22 @@ export default function Footer({ onCtaClick }: FooterProps) {
             <h4 className="font-semibold text-white">Contact</h4>
             <div className="space-y-2">
               <a
-                href="tel:+17045799558"
+                href="tel:+17703544594"
                 className="flex items-center gap-2 text-gray-400 hover:text-blue-400 transition-colors text-sm"
               >
                 <Phone className="w-4 h-4 flex-shrink-0" />
-                <span>(704) 579-9558</span>
+                <span>(770) 354-4594</span>
               </a>
               <a
-                href="mailto:randyssewerdraincleaning@gmail.com"
+                href="mailto:info@ridgewaymechanicalplumbing.com"
                 className="flex items-center gap-2 text-gray-400 hover:text-blue-400 transition-colors text-sm break-all"
               >
                 <Mail className="w-4 h-4 flex-shrink-0" />
-                <span>randyssewerdraincleaning@gmail.com</span>
+                <span>info@ridgewaymechanicalplumbing.com</span>
               </a>
               <div className="flex items-start gap-2 text-gray-400 text-sm">
                 <MapPin className="w-4 h-4 mt-0.5 flex-shrink-0" />
-                <span>Gastonia, NC 28056</span>
+                <span>Atlanta, GA</span>
               </div>
             </div>
           </div>
@@ -90,7 +90,7 @@ export default function Footer({ onCtaClick }: FooterProps) {
         {/* Bottom Section */}
         <div className="border-t border-white/10 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-gray-400 text-sm">
-            © 2025 Randy&apos;s Sewer Drain Cleaning. All rights reserved. Gastonia, NC.
+            © 2025 Ridgeway Mechanical Plumbing. All rights reserved. Atlanta, GA.
           </p>
           <Button
             onClick={onCtaClick}

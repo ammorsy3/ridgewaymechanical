@@ -18,28 +18,28 @@ interface TestimonialsSectionProps {
 export default function TestimonialsSection({ onLearnMoreClick }: TestimonialsSectionProps) {
   const testimonials: Testimonial[] = [
     {
-      name: 'Madison H.',
-      role: 'Hired on Thumbtack',
-      location: 'Toilet Replacement',
+      name: 'David M.',
+      role: 'Homeowner',
+      location: 'Atlanta, GA',
       rating: 5,
       quote:
-        'Randy was quick to respond and fast with completion of the service. The installation was done expeditiously and thoroughly. I will definitely contact again for my next toilet replacement.',
+        "We've used Ridgeway Plumbing for over 15 years and they've never once let us down. Honest, fast, and always professional. There's no one else I'd call.",
     },
     {
-      name: 'AnneMarie L.',
-      role: 'Hired on Thumbtack',
-      location: 'Plumbing Service',
+      name: 'Jennifer R.',
+      role: 'Property Manager',
+      location: 'Marietta, GA',
       rating: 5,
       quote:
-        'We really enjoyed working with Randy! He was punctual and very professional. We will be using him for our future plumbing needs.',
+        'Responded to a gas leak emergency within the hour. The technician was certified, calm, and walked us through every step. Truly saved the day. Highly recommend.',
     },
     {
-      name: 'Bryan C.',
-      role: 'Hired on Thumbtack',
-      location: 'Plumbing Service',
+      name: 'Robert K.',
+      role: 'Homeowner',
+      location: 'Sandy Springs, GA',
       rating: 5,
       quote:
-        "Randy's team scheduled me quickly and performed the job better than expected. I appreciate their patience. I will use them again for future projects.",
+        "The trenchless water line repair saved our yard and our budget. Ridgeway's crew was clean, fast, and the work was spotless. Outstanding from start to finish.",
     },
   ];
 
@@ -59,7 +59,7 @@ export default function TestimonialsSection({ onLearnMoreClick }: TestimonialsSe
             What Our Customers Say
           </h2>
           <p className="text-lg text-slate-600 max-w-2xl mx-auto text-balance">
-            Real reviews from homeowners and businesses across Gastonia, NC
+            Real reviews from homeowners and businesses across Atlanta, GA
           </p>
         </div>
 

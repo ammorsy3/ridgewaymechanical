@@ -29,7 +29,7 @@ export default function StickyBottomBar({ onCtaClick }: StickyBottomBarProps) {
       <div className="flex gap-3 max-w-sm mx-auto">
         {/* Primary: Call */}
         <a
-          href="tel:+17045799558"
+          href="tel:+17703544594"
           className="flex-1 bg-blue-600 active:bg-blue-700 text-white font-black py-3.5 rounded-xl flex items-center justify-center gap-2 text-sm shadow-lg shadow-blue-500/30 active:scale-95 transition-transform"
         >
           <Phone className="w-4 h-4" />

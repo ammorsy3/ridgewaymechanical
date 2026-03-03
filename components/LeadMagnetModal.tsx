@@ -70,19 +70,19 @@ export default function LeadMagnetModal({ isOpen, onClose }: LeadMagnetModalProp
 
                         <h2 className="text-3xl md:text-4xl font-black text-slate-900 mb-4 leading-tight">
                             The Homeowner's <br />
-                            <span className="text-orange-600">Drain & Sewer Guide</span>
+                            <span className="text-orange-600">Plumbing Emergency Guide</span>
                         </h2>
 
                         <p className="text-base text-slate-600 mb-8 leading-relaxed font-medium">
-                            Learn how to spot early warning signs and what to do before calling a pro — from the experts at Randy's.
+                            Learn how to spot early warning signs and what to do before calling a pro — from the 35-year experts at Ridgeway.
                         </p>
 
                         <div className="space-y-3">
                             {[
-                                "Warning signs of a main line clog",
+                                "Warning signs of a sewer line failure",
+                                "How to respond to a gas leak",
                                 "When to call vs. DIY",
-                                "How hydro jetting works",
-                                "Senior & veteran discount info"
+                                "What trenchless repair can save you"
                             ].map((item, i) => (
                                 <div key={i} className="flex items-center gap-3">
                                     <div className="w-5 h-5 rounded-full bg-green-100 flex items-center justify-center text-green-600">
@@ -136,7 +136,7 @@ export default function LeadMagnetModal({ isOpen, onClose }: LeadMagnetModalProp
                                     </Button>
                                 </form>
                                 <p className="text-[9px] text-slate-500 text-center mt-6 uppercase tracking-widest font-bold">
-                                    From Randy's Sewer Drain Cleaning — Gastonia, NC
+                                    From Ridgeway Mechanical Plumbing — Atlanta, GA
                                 </p>
                             </div>
                         ) : (

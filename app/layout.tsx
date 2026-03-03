@@ -9,20 +9,20 @@ const _geist = Geist({ subsets: ["latin"] });
 const _geistMono = Geist_Mono({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Randy's Sewer Drain Cleaning | Gastonia, NC — Free Estimates",
-  description: 'Top quality sewer line cleaning, water jetting, and plumbing repairs in Gastonia, NC. Free estimates. 25% off for seniors & veterans. Call (704) 579-9558.',
-  keywords: 'sewer drain cleaning, Gastonia NC, drain clog, water jetting, sewer line cleaning, plumber Gastonia, Randy sewer drain',
+  title: "Ridgeway Mechanical Plumbing | Atlanta, GA — Free Estimates",
+  description: 'Trusted Atlanta plumber since 1985. Sewer line repair, emergency gas leak response, trenchless water line repair, and commercial plumbing. Top 1% nationally. Call (770) 354-4594.',
+  keywords: 'plumber Atlanta GA, sewer line repair Atlanta, emergency plumber Atlanta, trenchless water line repair, gas leak Atlanta, Ridgeway Mechanical Plumbing, Atlanta plumbing',
   generator: 'v0.app',
   openGraph: {
-    title: "Randy's Sewer Drain Cleaning | Gastonia, NC",
-    description: 'Residential & commercial sewer and drain services in Gastonia, NC. Free estimates. Senior & veteran discounts.',
+    title: "Ridgeway Mechanical Plumbing | Atlanta, GA",
+    description: 'Serving Atlanta since 1985. Top 1% nationally with a 95%+ quality score. Free estimates — residential & commercial plumbing experts.',
     type: 'website',
-    url: 'https://randyssewerdraincleaning.com',
-    siteName: "Randy's Sewer Drain Cleaning",
+    url: 'https://ridgewaymechanicalplumbing.com',
+    siteName: "Ridgeway Mechanical Plumbing",
   },
   icons: {
-    icon: '/randy-sewer-drain-cleaning-logo.jpeg',
-    apple: '/randy-sewer-drain-cleaning-logo.jpeg',
+    icon: '/ridgeway-logo.webp',
+    apple: '/ridgeway-logo.webp',
   },
 }
 

@@ -14,16 +14,16 @@ import {
 } from 'lucide-react';
 
 const statItems = [
-  { icon: ThumbsUp, value: '400+', label: 'Jobs Completed', color: 'text-blue-600', bg: 'bg-blue-50', border: 'border-blue-100' },
-  { icon: Star, value: '4.7 ★', label: 'Thumbtack Rating', color: 'text-amber-500', bg: 'bg-amber-50', border: 'border-amber-100' },
-  { icon: Clock, value: '21 yrs', label: 'Experience', color: 'text-blue-600', bg: 'bg-blue-50', border: 'border-blue-100' },
-  { icon: Users, value: '300+', label: 'Verified Reviews', color: 'text-amber-500', bg: 'bg-amber-50', border: 'border-amber-100' },
+  { icon: Clock, value: '40+ yrs', label: 'In Business Since 1985', color: 'text-blue-600', bg: 'bg-blue-50', border: 'border-blue-100' },
+  { icon: Award, value: 'Top 1%', label: 'Nationally Ranked', color: 'text-amber-500', bg: 'bg-amber-50', border: 'border-amber-100' },
+  { icon: Star, value: '95%+', label: 'Quality Score', color: 'text-blue-600', bg: 'bg-blue-50', border: 'border-blue-100' },
+  { icon: ThumbsUp, value: 'Est. 1985', label: 'Atlanta\'s Trusted Plumber', color: 'text-amber-500', bg: 'bg-amber-50', border: 'border-amber-100' },
   { icon: ShieldCheck, value: '100%', label: 'Free Estimates', color: 'text-blue-600', bg: 'bg-blue-50', border: 'border-blue-100' },
-  { icon: Award, value: 'Top Pro', label: 'Thumbtack 2017–2018', color: 'text-amber-500', bg: 'bg-amber-50', border: 'border-amber-100' },
-  { icon: Zap, value: 'Same Day', label: 'Service Available', color: 'text-blue-600', bg: 'bg-blue-50', border: 'border-blue-100' },
-  { icon: MapPin, value: 'Gastonia', label: 'NC & Surrounding Areas', color: 'text-amber-500', bg: 'bg-amber-50', border: 'border-amber-100' },
-  { icon: Phone, value: '24/7', label: 'Emergency Ready', color: 'text-blue-600', bg: 'bg-blue-50', border: 'border-blue-100' },
-  { icon: CheckCircle, value: '5★ ×338', label: 'Consistent Excellence', color: 'text-amber-500', bg: 'bg-amber-50', border: 'border-amber-100' },
+  { icon: Users, value: 'Res. &', label: 'Commercial Plumbing', color: 'text-amber-500', bg: 'bg-amber-50', border: 'border-amber-100' },
+  { icon: Zap, value: 'Gas Leak', label: 'Emergency Response', color: 'text-blue-600', bg: 'bg-blue-50', border: 'border-blue-100' },
+  { icon: MapPin, value: 'Atlanta', label: 'GA & Surrounding Areas', color: 'text-amber-500', bg: 'bg-amber-50', border: 'border-amber-100' },
+  { icon: Phone, value: 'Emergency', label: 'Plumbing Services', color: 'text-blue-600', bg: 'bg-blue-50', border: 'border-blue-100' },
+  { icon: CheckCircle, value: 'Certified', label: 'Licensed Plumbers', color: 'text-amber-500', bg: 'bg-amber-50', border: 'border-amber-100' },
 ];
 
 function StatCard({ icon: Icon, value, label, color, bg, border }: typeof statItems[0]) {

@@ -9,21 +9,21 @@ export default function TrustBadges() {
       <div className="max-w-7xl mx-auto px-4">
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6 items-stretch">
 
-          {/* Thumbtack Top Pro — real award badge */}
+          {/* Est. 1985 — Ridgeway branding badge */}
           <div className="relative group col-span-2 md:col-span-1 animate-reveal delay-100">
             <div className="absolute -inset-0.5 bg-gradient-to-r from-blue-500 via-amber-400 to-blue-500 rounded-2xl opacity-60 group-hover:opacity-100 blur-sm transition-all duration-500 animate-pulse" />
             <div className="relative rounded-2xl p-6 flex flex-col items-center justify-center gap-3 bg-slate-900/90 backdrop-blur-xl border border-amber-500/30 group-hover:border-amber-400/60 transition-all duration-300 group-hover:scale-105 group-hover:shadow-2xl group-hover:shadow-amber-500/20 h-full min-h-[160px]">
               <div className="relative w-32 h-24 bg-white rounded-xl p-2 flex items-center justify-center group-hover:scale-110 transition-transform duration-300 shadow-inner">
                 <div className="relative w-full h-full">
                   <Image
-                    src="/randy-brand-logo.jpg"
-                    alt="Thumbtack Top Pro"
+                    src="/ridgeway-logo.webp"
+                    alt="Ridgeway Mechanical Plumbing"
                     fill
                     className="object-contain"
                   />
                 </div>
               </div>
-              <p className="text-amber-400 font-black text-xs uppercase tracking-widest text-center">Thumbtack Top Pro</p>
+              <p className="text-amber-400 font-black text-xs uppercase tracking-widest text-center">Serving Atlanta Since 1985</p>
             </div>
           </div>
 
@@ -41,7 +41,7 @@ export default function TrustBadges() {
             </div>
           </div>
 
-          {/* 25% Discount */}
+          {/* Top 1% Nationally */}
           <div className="relative group animate-reveal delay-300">
             <div className="absolute -inset-0.5 bg-gradient-to-r from-blue-600 via-blue-400 to-amber-500 rounded-2xl opacity-30 group-hover:opacity-80 blur-sm transition-all duration-500" />
             <div className="relative rounded-2xl p-6 text-center flex flex-col items-center gap-3 bg-slate-900/80 backdrop-blur-xl border border-slate-700/50 group-hover:border-blue-500/40 transition-all duration-300 group-hover:scale-105 group-hover:shadow-2xl group-hover:shadow-blue-500/20 h-full min-h-[160px] justify-center">
@@ -49,8 +49,8 @@ export default function TrustBadges() {
                 <Shield className="w-10 h-10" />
               </div>
               <div>
-                <h3 className="text-lg font-black text-white group-hover:text-blue-300 transition-colors leading-tight">25% Off</h3>
-                <p className="text-slate-400 text-xs mt-1">Seniors & veterans</p>
+                <h3 className="text-lg font-black text-white group-hover:text-blue-300 transition-colors leading-tight">Top 1% Nationally</h3>
+                <p className="text-slate-400 text-xs mt-1">95%+ quality score</p>
               </div>
             </div>
           </div>

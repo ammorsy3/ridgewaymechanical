@@ -21,39 +21,39 @@ export default function ServicesSection({ onCtaClick }: ServicesSectionProps) {
   const services: Service[] = [
     {
       icon: <Droplet className="w-8 h-8" />,
-      title: 'Sewer Line Cleaning',
-      description: 'Residential and commercial sewer line cleaning to restore full flow and prevent dangerous backups.',
-      image: '/randy-site-img1.jpg',
+      title: 'Sewer Line Repair',
+      description: 'Full sewer line inspections, repairs, and replacements for residential and commercial properties across Atlanta.',
+      image: '/service-drain.png',
     },
     {
       icon: <Waves className="w-8 h-8" />,
-      title: 'Hydro Jetting',
-      description: 'High-pressure hydro jetting blasts through grease, tree roots, and the toughest obstructions.',
-      image: '/service-hydro-jetting.png',
+      title: 'Emergency Gas Leak Response',
+      description: '24/7 emergency gas leak detection and repair — fast, certified, and safe. Don\'t wait, call immediately.',
+      image: '/service-leak.png',
     },
     {
       icon: <Camera className="w-8 h-8" />,
-      title: 'Sewer Line Camera',
-      description: 'Professional camera inspection to pinpoint exactly what\'s happening inside your sewer line.',
-      image: '/service-sewer-camera.png',
+      title: 'Trenchless Water Line Repair',
+      description: 'Modern no-dig trenchless technology to repair or replace water lines without tearing up your yard or driveway.',
+      image: '/service-pipe.png',
     },
     {
       icon: <Wind className="w-8 h-8" />,
-      title: 'Drain Clog & Repair',
-      description: 'All types of drain clogs cleared fast — single drains, multiple backups, and full line repairs.',
-      image: '/randy-img5.jpg',
+      title: 'Drain Cleaning',
+      description: 'Thorough drain cleaning to restore full flow and prevent recurring backups — single drains to full main lines.',
+      image: '/service-drain.png',
     },
     {
       icon: <Wrench className="w-8 h-8" />,
       title: 'Plumbing Repairs',
-      description: 'Toilet repairs & installs, faucet repairs & installs — kitchen and bath, done right.',
-      image: '/randy-img3.jpg',
+      description: 'Comprehensive plumbing repairs — pipe bursts, leaks, fixtures, and full system overhauls done right the first time.',
+      image: '/service-pipe.png',
     },
     {
       icon: <Thermometer className="w-8 h-8" />,
-      title: 'Water Heater Services',
-      description: 'Water heater repairs and installations for your home or business — tankless and traditional.',
-      image: '/service-pipe.png',
+      title: 'Commercial Plumbing',
+      description: 'Full-service commercial plumbing for Atlanta businesses — fast turnaround, certified technicians, minimal disruption.',
+      image: '/service-leak.png',
     },
   ];
 
@@ -65,7 +65,7 @@ export default function ServicesSection({ onCtaClick }: ServicesSectionProps) {
             Our Services
           </h2>
           <p className="text-lg text-text-secondary max-w-2xl mx-auto text-balance">
-            Residential & commercial sewer and drain services in Gastonia, NC — we don't stop until the job is done right
+            Residential & commercial plumbing in Atlanta, GA — trusted since 1985, we don't stop until the job is done right
           </p>
         </div>
 

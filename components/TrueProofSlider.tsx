@@ -48,7 +48,7 @@ export default function TrueProofSlider() {
                         <div className="space-y-4">
                             {[
                                 { label: "Blocked & Corroded", color: "text-slate-400" },
-                                { label: "Restored by Randy's", color: "text-blue-600" }
+                                { label: "Restored by Ridgeway", color: "text-blue-600" }
                             ].map((item, i) => (
                                 <div key={i} className="flex items-center gap-3">
                                     <div className={`w-3 h-3 rounded-full ${i === 0 ? 'bg-slate-300' : 'bg-blue-500 shadow-[0_0_10px_rgba(37,99,235,0.4)]'}`} />
@@ -98,7 +98,7 @@ export default function TrueProofSlider() {
                                 <div className="absolute inset-0">
                                     <Image
                                         src="/after.png"
-                                        alt="Clean professional plumbing installation by Randy's"
+                                        alt="Clean professional plumbing installation by Ridgeway"
                                         fill
                                         className="object-cover"
                                     />

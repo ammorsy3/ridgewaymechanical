@@ -10,28 +10,28 @@ interface LearnMoreModalProps {
 
 const reasons = [
   {
-    title: 'Sewer Line Specialists',
-    description: 'Randy\'s specializes in all residential and commercial sewer line cleaning and hydro jetting services.'
+    title: 'Established Since 1985',
+    description: 'Over 35 years of proven plumbing expertise in Atlanta and the surrounding Metro area — experience you can trust.'
   },
   {
-    title: 'Free Estimates',
-    description: 'Don\'t hesitate to reach out — we offer free estimates on all services with no obligation.'
+    title: 'Top 1% Nationally',
+    description: '95%+ quality score, placing Ridgeway among the top 1% of American plumbing businesses — a standard we\'ve maintained for decades.'
   },
   {
-    title: 'Competitive Rates',
-    description: 'Fair, transparent pricing. Plus 25% off for seniors and veterans — just mention it when you call.'
+    title: '24/7 Emergency Response',
+    description: 'Gas leaks and plumbing emergencies can\'t wait. Call (770) 354-4594 any time and our certified team will respond fast.'
   },
   {
-    title: 'Satisfaction Guaranteed',
-    description: 'We don\'t finish the job until you\'re fully satisfied. Your needs always come first.'
-  },
-  {
-    title: 'Mon–Fri Availability',
-    description: 'We\'re available Monday through Friday, 9AM–5PM. Book online or call anytime to schedule.'
+    title: 'Trenchless Technology',
+    description: 'Modern no-dig solutions to repair or replace water lines without tearing up your yard — faster, cleaner, and cost-effective.'
   },
   {
     title: 'Residential & Commercial',
-    description: 'From a single clogged drain to full commercial sewer line service — we handle it all.'
+    description: 'From a single home repair to full commercial plumbing systems — we\'ve handled it all since 1985.'
+  },
+  {
+    title: 'Satisfaction Guaranteed',
+    description: 'We don\'t stop until the job is done right. Your complete satisfaction is our only standard.'
   }
 ];
 
@@ -44,7 +44,7 @@ export default function LearnMoreModal({ isOpen, onClose }: LearnMoreModalProps)
         {/* Header */}
         <div className="sticky top-0 bg-gradient-to-r from-slate-950 to-slate-900 text-white p-6 flex items-center justify-between border-b border-orange-600/30">
           <div>
-            <h2 className="text-2xl md:text-3xl font-bold">Why Choose Randy's?</h2>
+            <h2 className="text-2xl md:text-3xl font-bold">Why Choose Ridgeway?</h2>
             <p className="text-gray-300 text-sm mt-1">Discover what makes us the trusted choice</p>
           </div>
           <button

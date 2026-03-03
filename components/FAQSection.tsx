@@ -22,27 +22,27 @@ export default function FAQSection({ onLearnMoreClick }: FAQSectionProps) {
     {
       question: 'Do you offer free estimates?',
       answer:
-        "Yes! Randy's Sewer Drain Cleaning offers FREE estimates on all plumbing and drain cleaning services. Contact us or book online — no obligation.",
+        "Yes! Ridgeway Mechanical Plumbing offers FREE estimates on all plumbing services. Contact us or book online — no obligation, no pressure.",
     },
     {
-      question: 'What are your hours of operation?',
+      question: 'How quickly do you respond to plumbing emergencies?',
       answer:
-        'We are open Monday through Friday, 9:00 AM to 5:00 PM. Contact us to schedule your appointment or get a free estimate.',
+        'We offer 24/7 emergency service for urgent situations like gas leaks, sewer backups, and burst pipes. Call (770) 354-4594 any time and our team will respond as fast as possible.',
     },
     {
-      question: 'Do you offer discounts for seniors or veterans?',
+      question: 'What is trenchless water line repair?',
       answer:
-        'Absolutely. We are proud to offer discounts on all plumbing repairs and sewer drain cleaning services for seniors and veterans. Just mention it when you call.',
+        'Trenchless repair uses modern technology to fix or replace underground water lines without digging up your yard or driveway. It\'s faster, cleaner, and often more affordable than traditional excavation. Ridgeway specializes in this method.',
     },
     {
       question: 'What areas do you serve?',
       answer:
-        'We serve Gastonia, McAdenville, Iron Station, Belmont, Cherryville, Cramerton, Dallas, Mount Holly, and surrounding Gaston County communities in NC.',
+        'We serve Atlanta, Marietta, Decatur, Sandy Springs, Smyrna, Dunwoody, Roswell, Norcross, and surrounding Metro Atlanta communities in GA.',
     },
     {
-      question: 'What types of drain and sewer services do you provide?',
+      question: 'What types of plumbing services do you provide?',
       answer:
-        'We specialize in sewer line cleaning, high-pressure hydro jetting, drain clog removal and repair, toilet repairs and installs, faucet repairs and installs, water heater repairs and installs, and general plumbing repairs for both residential and commercial properties.',
+        'We specialize in sewer line repair and replacement, emergency gas leak response, trenchless water line repair, drain cleaning, residential and commercial plumbing repairs, pipe bursts, and full plumbing system overhauls. Established in 1985, we handle it all.',
     },
   ];
 

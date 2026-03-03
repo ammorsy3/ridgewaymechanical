@@ -40,21 +40,21 @@ const flowSteps = [
 const metrics = [
     {
         icon: CheckCircle2,
-        value: '4.7★',
-        label: 'Average Rating',
-        description: 'Based on 339 verified Thumbtack reviews'
+        value: '95%+',
+        label: 'Quality Score',
+        description: 'Top 1% of American plumbing businesses'
     },
     {
         icon: TrendingUp,
-        value: '406+',
-        label: 'Jobs Completed',
-        description: 'Hired & completed on Thumbtack alone'
+        value: 'Est. 1985',
+        label: 'Atlanta\'s Trusted Plumber',
+        description: 'Residential & commercial plumbing across Metro Atlanta'
     },
     {
         icon: Shield,
-        value: '21+',
+        value: '40+',
         label: 'Years in Business',
-        description: 'Serving Gastonia & surrounding areas'
+        description: 'Serving Atlanta & surrounding areas since 1985'
     }
 ];
 

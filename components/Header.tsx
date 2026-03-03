@@ -81,14 +81,14 @@ export default function Header({ onCtaClick }: HeaderProps) {
         >
           <div className="relative w-12 h-12 rounded-xl border border-slate-200 bg-white flex items-center justify-center overflow-hidden group-hover:scale-105 transition-transform duration-300 shadow-md">
             <img
-              src="/randy-sewer-drain-cleaning-logo.jpeg"
-              alt="Randy's Sewer Drain Cleaning"
+              src="/ridgeway-logo.webp"
+              alt="Ridgeway Mechanical Plumbing"
               className="w-full h-full object-contain"
             />
           </div>
           <div className="hidden sm:block">
-            <h1 className="text-[17px] font-black text-slate-950 group-hover:text-blue-600 transition-colors tracking-tight leading-none">Randy's Sewer</h1>
-            <p className="text-[11px] text-blue-600 font-bold tracking-wide leading-tight mt-0.5">Drain Cleaning · Gastonia, NC</p>
+            <h1 className="text-[17px] font-black text-slate-950 group-hover:text-blue-600 transition-colors tracking-tight leading-none">Ridgeway Mechanical</h1>
+            <p className="text-[11px] text-blue-600 font-bold tracking-wide leading-tight mt-0.5">Plumbing · Atlanta, GA</p>
           </div>
         </div>
 
@@ -115,13 +115,13 @@ export default function Header({ onCtaClick }: HeaderProps) {
         {/* Phone and CTA - Desktop */}
         <div className="hidden md:flex items-center gap-6">
           <a
-            href="tel:+17045799558"
+            href="tel:+17703544594"
             className="flex items-center gap-2 group"
           >
             <div className="w-8 h-8 rounded-full bg-blue-100 flex items-center justify-center text-blue-600 group-hover:bg-blue-600 group-hover:text-white transition-all duration-300">
               <Phone className="w-4 h-4" />
             </div>
-            <span className="font-bold text-slate-950 group-hover:text-blue-600 transition-colors">(704) 579-9558</span>
+            <span className="font-bold text-slate-950 group-hover:text-blue-600 transition-colors">(770) 354-4594</span>
           </a>
           <Button
             onClick={onCtaClick}
@@ -133,7 +133,7 @@ export default function Header({ onCtaClick }: HeaderProps) {
 
         {/* Mobile Menu Toggle */}
         <div className="md:hidden flex items-center gap-4">
-          <a href="tel:+17045799558" className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center text-blue-600">
+          <a href="tel:+17703544594" className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center text-blue-600">
             <Phone className="w-5 h-5" />
           </a>
           <button

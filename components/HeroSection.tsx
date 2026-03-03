@@ -12,7 +12,7 @@ export default function HeroSection({ onCtaClick }: HeroSectionProps) {
   const [text, setText] = useState('');
   const [wordIndex, setWordIndex] = useState(0);
   const [isDeleting, setIsDeleting] = useState(false);
-  const words = ['Clog', 'Backup', 'Drain', 'Block'];
+  const words = ['Leak', 'Clog', 'Backup', 'Break'];
   const [speed, setSpeed] = useState(150);
 
   useEffect(() => {
@@ -70,20 +70,20 @@ export default function HeroSection({ onCtaClick }: HeroSectionProps) {
             </h1>
             <div className="h-1.5 w-24 bg-blue-500 rounded-full" />
             <h2 className="text-xl md:text-2xl text-slate-300 font-medium tracking-wide">
-              Sewer & Drain Experts. Gastonia, NC.
+              Atlanta's Trusted Plumbing Experts. Since 1985.
             </h2>
           </div>
 
           <p className="text-lg md:text-xl text-slate-400 leading-relaxed max-w-lg text-balance animate-reveal delay-100">
-            Residential & commercial sewer line cleaning, hydro jetting, and all plumbing repairs. <span className="text-white font-semibold">Free estimates</span> — we won't stop until you're satisfied.
+            Sewer line repair, emergency gas leaks, trenchless water line repair, and full residential & commercial plumbing. <span className="text-white font-semibold">Free estimates</span> — we won't stop until you're satisfied.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-3 pt-4 animate-reveal delay-200">
             <a
-              href="tel:+17045799558"
+              href="tel:+17703544594"
               className="inline-flex items-center justify-center bg-blue-600 hover:bg-blue-700 text-white px-6 py-4 text-lg rounded-xl font-black w-full sm:w-auto shadow-[0_0_20px_rgba(37,99,235,0.35)] hover:shadow-[0_0_32px_rgba(37,99,235,0.55)] transition-all duration-300 active:scale-95"
             >
-              📞 24/7 Emergency Service
+              📞 Call (770) 354-4594
             </a>
             <Button
               onClick={onCtaClick}
@@ -106,7 +106,7 @@ export default function HeroSection({ onCtaClick }: HeroSectionProps) {
               <div className="w-10 h-10 rounded-xl bg-blue-500/10 flex items-center justify-center border border-blue-500/20 group-hover:border-blue-500/40 transition-colors">
                 <span className="text-blue-400 font-bold">✓</span>
               </div>
-              <span className="text-sm font-medium text-slate-300">25% Senior & Veteran Discount</span>
+              <span className="text-sm font-medium text-slate-300">Top 1% Nationally — 95%+ Quality Score</span>
             </div>
             <div className="flex items-center gap-3 group">
               <div className="w-10 h-10 rounded-xl bg-blue-500/10 flex items-center justify-center border border-blue-500/20 group-hover:border-blue-500/40 transition-colors">
@@ -123,7 +123,7 @@ export default function HeroSection({ onCtaClick }: HeroSectionProps) {
           <div className="relative h-[300px] sm:h-[400px] md:h-[600px] rounded-2xl overflow-hidden glass-card">
             <Image
               src="/hero-plumber-action.png"
-              alt="Randy's Sewer Drain Cleaning — Professional plumber using drain cleaning machine"
+              alt="Ridgeway Mechanical Plumbing — Professional plumber serving Atlanta, GA"
               fill
               className="object-cover object-center group-hover:scale-110 transition-transform duration-1000"
               priority
@@ -136,13 +136,13 @@ export default function HeroSection({ onCtaClick }: HeroSectionProps) {
                 <div className="flex -space-x-3">
                   {['/avatar-1.png', '/avatar-2.png', '/avatar-3.png'].map((src, i) => (
                     <div key={i} className="relative w-8 h-8 rounded-full border-2 border-slate-900 bg-slate-800 overflow-hidden">
-                      <Image src={src} alt="Gastonia resident" fill className="object-cover" />
+                      <Image src={src} alt="Atlanta homeowner" fill className="object-cover" />
                     </div>
                   ))}
                 </div>
                 <div>
-                  <p className="text-white font-bold text-sm">Serving Gastonia Since Day One</p>
-                  <p className="text-slate-400 text-xs text-nowrap">Local sewer & drain experts</p>
+                  <p className="text-white font-bold text-sm">Serving Atlanta Since 1985</p>
+                  <p className="text-slate-400 text-xs text-nowrap">Top 1% plumbing experts nationally</p>
                 </div>
               </div>
             </div>

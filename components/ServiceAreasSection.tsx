@@ -3,14 +3,14 @@
 import { MapPin } from 'lucide-react';
 
 const areas = [
-  'Gastonia',
-  'Belmont',
-  'Mount Holly',
-  'Cramerton',
-  'Dallas',
-  'Cherryville',
-  'McAdenville',
-  'Iron Station',
+  'Atlanta',
+  'Marietta',
+  'Decatur',
+  'Sandy Springs',
+  'Smyrna',
+  'Dunwoody',
+  'Roswell',
+  'Norcross',
 ];
 
 export default function ServiceAreasSection() {
@@ -26,11 +26,11 @@ export default function ServiceAreasSection() {
           {areas.map((area, i) => (
             <span key={i} className="flex items-center gap-1.5 text-sm text-slate-600 font-medium">
               <span className="w-1 h-1 rounded-full bg-blue-400 inline-block" />
-              {area}, NC
+              {area}, GA
             </span>
           ))}
           <div className="hidden sm:block w-px h-4 bg-slate-300" />
-          <span className="text-xs text-slate-500 italic shrink-0">& surrounding Gaston County areas</span>
+          <span className="text-xs text-slate-500 italic shrink-0">& surrounding Metro Atlanta areas</span>
         </div>
       </div>
     </div>

@@ -91,9 +91,9 @@ export default function DiagnosticWizard({ onCtaClick }: DiagnosticWizardProps) 
             title: 'Urgency',
             question: 'How urgent is this for you?',
             options: [
-                { label: 'As Soon As Possible', value: 'now', icon: AlertTriangle, assessment: 'This sounds like it needs attention quickly. Call Randy\'s directly at (704) 579-9558 to schedule your free estimate. We\'ll assess the situation and get it resolved.', urgency: 'high' },
-                { label: 'This Week', value: 'soon', icon: Clock, assessment: 'Good news — catching this early saves money and prevents bigger damage. Book your free estimate with Randy\'s and we\'ll get a technician out to you this week.', urgency: 'medium' },
-                { label: 'Get a Free Quote', value: 'later', icon: CheckCircle2, assessment: 'Smart move to plan ahead. Randy\'s offers free estimates with no obligation. Call (704) 579-9558 or book online to schedule at your convenience.', urgency: 'low' },
+                { label: 'As Soon As Possible', value: 'now', icon: AlertTriangle, assessment: 'This sounds like it needs attention quickly. Call Ridgeway directly at (770) 354-4594 to schedule your free estimate. We\'ll assess the situation and get it resolved fast.', urgency: 'high' },
+                { label: 'This Week', value: 'soon', icon: Clock, assessment: 'Good news — catching this early saves money and prevents bigger damage. Book your free estimate with Ridgeway and we\'ll get a certified technician out to you this week.', urgency: 'medium' },
+                { label: 'Get a Free Quote', value: 'later', icon: CheckCircle2, assessment: 'Smart move to plan ahead. Ridgeway offers free estimates with no obligation. Call (770) 354-4594 or book online to schedule at your convenience.', urgency: 'low' },
             ]
         }
     };
@@ -107,9 +107,9 @@ export default function DiagnosticWizard({ onCtaClick }: DiagnosticWizardProps) 
             let customText = option.assessment;
 
             if (newSelections['problem-type'] === 'sewer' && option.urgency === 'high') {
-                customText = "Main Line Warning: Sewage backups and sewer smell can indicate a serious blockage in your main line. Randy's specializes in exactly this — call (704) 579-9558 for a free estimate right away.";
+                customText = "Main Line Warning: Sewage backups and sewer smell can indicate a serious blockage in your main line. Ridgeway's specializes in exactly this — call (770) 354-4594 for a free estimate right away.";
             } else if (newSelections['problem-type'] === 'blocked' && newSelections['blockage-type'] === 'multiple') {
-                customText = "Main Line Concern: Multiple backed-up drains often signal a deeper sewer line issue. Randy's hydro jetting service is designed for exactly this. Call (704) 579-9558 for a free assessment.";
+                customText = "Main Line Concern: Multiple backed-up drains often signal a deeper sewer line issue. Ridgeway's hydro jetting service is designed for exactly this. Call (770) 354-4594 for a free assessment.";
             }
 
             setFinalAssessment({
@@ -264,7 +264,7 @@ export default function DiagnosticWizard({ onCtaClick }: DiagnosticWizardProps) 
                                     </div>
 
                                     <p className="mt-6 text-slate-400 text-sm">
-                                        No obligation. Free estimates — Randy's Sewer Drain Cleaning, Gastonia, NC.
+                                        No obligation. Free estimates — Ridgeway Mechanical Plumbing, Atlanta, GA.
                                     </p>
                                 </div>
                             )}
