@@ -72,11 +72,11 @@ export default function Footer({ onCtaClick }: FooterProps) {
                 <span>(770) 354-4594</span>
               </a>
               <a
-                href="mailto:info@ridgewaymechanicalplumbing.com"
+                href="mailto:alan@ridgewaymechanical.com"
                 className="flex items-center gap-2 text-gray-400 hover:text-blue-400 transition-colors text-sm break-all"
               >
                 <Mail className="w-4 h-4 flex-shrink-0" />
-                <span>info@ridgewaymechanicalplumbing.com</span>
+                <span>alan@ridgewaymechanical.com</span>
               </a>
               <div className="flex items-start gap-2 text-gray-400 text-sm">
                 <MapPin className="w-4 h-4 mt-0.5 flex-shrink-0" />
